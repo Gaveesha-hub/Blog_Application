@@ -188,7 +188,7 @@
 <footer>
     <div class="container text-center">
         <p class="mb-1"><strong style="color:#60a5fa;">SE Project Blog</strong> — Built with Laravel</p>
-        <p class="mb-0 small">Programming Frameworks & Languages — Assessment 2</p>
+        <!-- <p class="mb-0 small">Programming Frameworks & Languages — Assessment 2</p> -->
     </div>
 </footer>
 
