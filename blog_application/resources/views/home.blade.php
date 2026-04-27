@@ -9,12 +9,12 @@
     <div class="container text-center">
         <h1 class="display-4 fw-bold mb-3">Software Engineering<br>Project Blog</h1>
         <p class="lead mb-4 text-light opacity-75">Explore final year projects from SE students. Share your work, insights, and breakthroughs.</p>
-        <a href="{{ route('posts.create') }}" class="btn btn-primary btn-lg me-3">
+        <!-- <a href="{{ route('posts.create') }}" class="btn btn-primary btn-lg me-3">
             <i class="bi bi-pencil me-2"></i>Write a Post
         </a>
         <a href="{{ route('posts.index') }}" class="btn btn-outline-light btn-lg">
             <i class="bi bi-grid me-2"></i>Browse All Posts
-        </a>
+        </a> -->
     </div>
 </div>
 
