@@ -75,7 +75,7 @@
         </div>
 
         {{-- Sidebar --}}
-        <div class="col-lg-4">
+        <!-- <div class="col-lg-4">
             <div class="sidebar-card">
                 <h5 class="fw-bold mb-3"><i class="bi bi-tags me-2 text-primary"></i>Browse by Tag</h5>
                 @forelse($allTags as $tag)
@@ -86,7 +86,7 @@
                 @empty
                     <p class="text-muted small">No tags yet.</p>
                 @endforelse
-            </div>
+            </div> -->
 
             <div class="sidebar-card">
                 <h5 class="fw-bold mb-3"><i class="bi bi-info-circle me-2 text-primary"></i>About This Blog</h5>

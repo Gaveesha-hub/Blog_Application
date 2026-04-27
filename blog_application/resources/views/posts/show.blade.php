@@ -11,7 +11,7 @@
                 <i class="bi bi-arrow-left me-1"></i>Back to All Posts
             </a>
 
-            <div class="card p-5 mb-4">
+            <!-- <div class="card p-5 mb-4">
                 {{-- Tags --}}
                 <div class="mb-3">
                     @foreach($post->tags as $tag)
@@ -19,7 +19,7 @@
                             <i class="bi bi-tag-fill me-1"></i>{{ $tag->name }}
                         </a>
                     @endforeach
-                </div>
+                </div> -->
 
                 <h1 class="fw-bold mb-3">{{ $post->title }}</h1>
 
