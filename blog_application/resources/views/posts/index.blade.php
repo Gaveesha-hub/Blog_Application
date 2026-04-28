@@ -6,7 +6,7 @@
 <div class="container py-5">
     <div class="row">
         <div class="col-lg-8">
-            {{-- Search Bar --}}
+            <!-- {{-- Search Bar --}}
             <form action="{{ route('posts.index') }}" method="GET" class="mb-4">
                 <div class="input-group">
                     <input type="text" name="search" class="form-control form-control-lg"
@@ -19,7 +19,7 @@
                         <a href="{{ route('posts.index') }}" class="btn btn-outline-secondary">Clear</a>
                     @endif
                 </div>
-            </form>
+            </form> -->
 
             <div class="d-flex justify-content-between align-items-center mb-4">
                 <h4 class="fw-bold mb-0">
@@ -29,9 +29,9 @@
                         All Posts ({{ $posts->total() }})
                     @endif
                 </h4>
-                <a href="{{ route('posts.create') }}" class="btn btn-primary btn-sm">
+                <!-- <a href="{{ route('posts.create') }}" class="btn btn-primary btn-sm">
                     <i class="bi bi-plus-lg me-1"></i>New Post
-                </a>
+                </a> -->
             </div>
 
             @forelse($posts as $post)
@@ -69,7 +69,7 @@
             {{ $posts->links() }}
         </div>
 
-        {{-- Sidebar --}}
+        <!-- {{-- Sidebar --}}
         <div class="col-lg-4">
             <div class="sidebar-card">
                 <h5 class="fw-bold mb-3"><i class="bi bi-tags me-2 text-primary"></i>Tags</h5>
@@ -79,7 +79,7 @@
                     </a>
                 @endforeach
             </div>
-        </div>
+        </div> -->
     </div>
 </div>
 @endsection
